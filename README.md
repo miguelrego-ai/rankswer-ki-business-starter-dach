@@ -1,6 +1,6 @@
 # Rankswer KI-Business-Universum (Edition 2027) – Kostenloses Starter-Repo
 
-**Das offizielle kostenlose Teaser-Angebot des Rankswer KI-Business-Universums (Edition 2027).**
+**Das offizielle kostenlose Praxis-Starter-Kit des Rankswer KI-Business-Universums (Edition 2027).**
 Praxissystem für **Claude AI, Claude Cowork & Claude Code** für KMU, Selbstständige und Teams im DACH-Raum – ohne Programmieren.
 
 > 3 kostenlose Praxis-Skills · 1 sofort nutzbare `CLAUDE.md`-Vorlage · 1 DSGVO-Ampel-Kurzreferenz
@@ -15,7 +15,7 @@ Praxissystem für **Claude AI, Claude Cowork & Claude Code** für KMU, Selbstst�
 
 Ein kostenloser Einstieg in die Arbeit mit Claude AI, Claude Cowork und Claude Code im deutschsprachigen Business-Alltag. Du bekommst drei sofort einsetzbare Skills und eine Start-Vorlage, mit der deine Ergebnisse klarer, sicherer und brauchbarer werden.
 
-Dieses Starter-Repo ist bewusst ein **Teaser**: Es zeigt die Arbeitsweise des vollständigen Praxis-Systems, enthält aber nur einen kleinen Ausschnitt davon.
+Dieses **kostenlose Praxis-Starter-Kit** zeigt dir die Arbeitsweise des vollständigen Praxis-Systems: drei sofort einsetzbare Praxis-Skills, mit denen du noch heute bessere, sicherere Ergebnisse erzielst.
 
 ---
 
@@ -24,9 +24,9 @@ Dieses Starter-Repo ist bewusst ein **Teaser**: Es zeigt die Arbeitsweise des vo
 | Datei | Was du bekommst |
 |---|---|
 | [`templates/CLAUDE.md`](templates/CLAUDE.md) | Starter-Vorlage für deutschsprachige KMU & Selbstständige: Ziel-Definition, Selbst-Check-Regel, de-CH/de-DE-Stilregeln, DSGVO-Leitplanken |
-| [`skills/01-ziel-und-selbst-check/SKILL.md`](skills/01-ziel-und-selbst-check/SKILL.md) | **Teaser-Skill #1:** Aufgaben erst mit klarem Ziel bearbeiten und vor der Abgabe selbst prüfen |
-| [`skills/02-dsgvo-ampel-check/SKILL.md`](skills/02-dsgvo-ampel-check/SKILL.md) | **Teaser-Skill #2:** Daten vor der Eingabe nach Grün / Gelb / Rot einstufen und anonymisieren |
-| [`skills/03-kmu-briefing-generator/SKILL.md`](skills/03-kmu-briefing-generator/SKILL.md) | **Teaser-Skill #3:** Aus unsortierten Stichpunkten in 60 Sekunden ein klares Kunden- oder Team-Briefing |
+| [`skills/01-ziel-und-selbst-check/SKILL.md`](skills/01-ziel-und-selbst-check/SKILL.md) | **Praxis-Skill #1:** Aufgaben erst mit klarem Ziel bearbeiten und vor der Abgabe selbst prüfen |
+| [`skills/02-dsgvo-ampel-check/SKILL.md`](skills/02-dsgvo-ampel-check/SKILL.md) | **Praxis-Skill #2:** Daten vor der Eingabe nach Grün / Gelb / Rot einstufen und anonymisieren |
+| [`skills/03-kmu-briefing-generator/SKILL.md`](skills/03-kmu-briefing-generator/SKILL.md) | **Praxis-Skill #3:** Aus unsortierten Stichpunkten in 60 Sekunden ein klares Kunden- oder Team-Briefing |
 | [`docs/DSGVO-AMPEL-KURZREFERENZ.md`](docs/DSGVO-AMPEL-KURZREFERENZ.md) | 1-Seiten-Übersicht für KMU-Teams im DACH-Raum |
 | [`LICENSE`](LICENSE) | MIT-Lizenz |
 
@@ -37,7 +37,7 @@ Dieses Starter-Repo ist bewusst ein **Teaser**: Es zeigt die Arbeitsweise des vo
 ### 1. Repo holen
 
 ```bash
-git clone https://github.com/<GITHUB-KONTO>/rankswer-ki-business-starter-dach.git
+git clone https://github.com/miguelrego-ai/rankswer-ki-business-starter-dach.git
 cd rankswer-ki-business-starter-dach
 ```
 
@@ -54,7 +54,7 @@ cp templates/CLAUDE.md ./CLAUDE.md
 - **Claude Code:** `CLAUDE.md` im Projektordner wird beim Start automatisch gelesen.
 - **Claude AI / Claude Cowork (Projekte):** Inhalt der `CLAUDE.md` als Projektanweisung bzw. Wissensdatei im Projekt hinterlegen.
 
-### 3. Die 3 Teaser-Skills installieren
+### 3. Die 3 Praxis-Skills installieren
 
 ```bash
 mkdir -p .claude/skills
@@ -81,7 +81,7 @@ Drucke [`docs/DSGVO-AMPEL-KURZREFERENZ.md`](docs/DSGVO-AMPEL-KURZREFERENZ.md) au
 
 ---
 
-## Die 3 kostenlosen Teaser-Skills im Überblick
+## Die 3 kostenlosen Praxis-Skills im Überblick
 
 ### #1 – Ziel & Selbst-Check
 Claude formuliert vor der Arbeit ein klares Ziel mit Abnahmekriterien und prüft das Ergebnis vor der Abgabe selbst dagegen. Weniger Nacharbeit, weniger Raten.
@@ -131,6 +131,7 @@ Mehr über Rankswer: [https://rankswer.com/de/](https://rankswer.com/de/)
 ## Autor
 
 **Miguel Rego** · Rankswer LLC
+GitHub: [github.com/miguelrego-ai/rankswer-ki-business-starter-dach](https://github.com/miguelrego-ai/rankswer-ki-business-starter-dach)  
 [ki-business-universum.apps.grok.bot](https://ki-business-universum.apps.grok.bot) · [rankswer.com/de](https://rankswer.com/de/)
 
 ## Lizenz
