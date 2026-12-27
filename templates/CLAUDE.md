@@ -1,6 +1,6 @@
 # CLAUDE.md – Starter-Vorlage für KMU & Selbstständige (DACH)
 
-> Kostenloser Teaser aus dem **Rankswer KI-Business-Universum (Edition 2027)**.
+> Kostenloses Praxis-Starter-Kit aus dem **Rankswer KI-Business-Universum (Edition 2027)**.
 > Fülle alle Platzhalter in [eckigen Klammern] aus und lösche, was nicht passt.
 
 ## 1. Wer wir sind
