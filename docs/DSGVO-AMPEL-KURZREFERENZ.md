@@ -1,6 +1,6 @@
 # DSGVO-Ampel – Kurzreferenz für KMU-Teams im DACH-Raum
 
-> Kostenloser Teaser aus dem **Rankswer KI-Business-Universum (Edition 2027)**.
+> Kostenloses Praxis-Starter-Kit aus dem **Rankswer KI-Business-Universum (Edition 2027)**.
 > Vor jeder Eingabe in Claude AI, Claude Cowork oder Claude Code kurz prüfen. *Allgemeine Praxishilfe, keine Rechtsberatung.*
 
 ## Die drei Stufen
@@ -26,7 +26,7 @@
 - [ ] Zugriffe angebundener Werkzeuge auf das Nötigste beschränkt
 
 ## Automatisch prüfen
-Nutze den kostenlosen Teaser-Skill [`02-dsgvo-ampel-check`](../skills/02-dsgvo-ampel-check/SKILL.md): Er stuft Eingaben ein und erstellt bei Gelb direkt eine anonymisierte Fassung.
+Nutze den kostenlosen Praxis-Skill [`02-dsgvo-ampel-check`](../skills/02-dsgvo-ampel-check/SKILL.md): Er stuft Eingaben ein und erstellt bei Gelb direkt eine anonymisierte Fassung.
 
 ---
 
