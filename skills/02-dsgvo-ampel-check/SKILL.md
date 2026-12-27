@@ -1,11 +1,11 @@
 ---
 name: dsgvo-ampel-check
-description: Kostenloser Teaser-Skill aus dem Rankswer KI-Business-Universum (Edition 2027). Stuft Texte und Daten vor der Eingabe in Claude nach Grün, Gelb oder Rot ein und erstellt bei Gelb eine anonymisierte Fassung. Für KMU-Teams im DACH-Raum.
-version: "2027.1-teaser"
+description: Kostenloser Praxis-Skill aus dem Rankswer KI-Business-Universum (Edition 2027). Stuft Texte und Daten vor der Eingabe in Claude nach Grün, Gelb oder Rot ein und erstellt bei Gelb eine anonymisierte Fassung. Für KMU-Teams im DACH-Raum.
+version: "2027.1"
 license: MIT
 ---
 
-# Teaser-Skill #2: DSGVO-Ampel-Check
+# Praxis-Skill #2: DSGVO-Ampel-Check
 
 ## Wofür?
 Bevor Daten in Claude AI, Claude Cowork oder Claude Code eingegeben werden, soll klar sein: **Darf ich das so eingeben?** Dieser Skill stuft den Inhalt ein, erklärt die Einstufung und liefert bei Bedarf eine anonymisierte Fassung.
@@ -72,7 +72,7 @@ Hinweis auf indirekte Rückschlüsse: [falls vorhanden]
 >
 > Anonymisierte Fassung: «Kunde [PERSON_1], [EMAIL_1], beschwert sich über die verspätete Lieferung von Auftrag [ID_1].»
 
-## Grenzen dieses Teaser-Skills
+## Grenzen dieses Praxis-Skills
 Dieser Skill prüft **einzelne Eingaben**. Er ersetzt keine Datenschutz-Folgenabschätzung, keine Prüfung von Verträgen zur Auftragsverarbeitung und keine internen Richtlinien.
 
 ---
@@ -86,4 +86,4 @@ Dieser Skill prüft **einzelne Eingaben**. Er ersetzt keine Datenschutz-Folgenab
 ➜ **Vollsystem ansehen:** [https://ki-business-universum.apps.grok.bot](https://ki-business-universum.apps.grok.bot)
 
 ---
-*Kostenloser Teaser · Rankswer KI-Business-Universum (Edition 2027) · Miguel Rego / Rankswer LLC · Unabhängiges Angebot, keine Verbindung zu Anthropic.*
+*Kostenloses Praxis-Starter-Kit · Rankswer KI-Business-Universum (Edition 2027) · Miguel Rego / Rankswer LLC · Unabhängiges Angebot, keine Verbindung zu Anthropic.*
