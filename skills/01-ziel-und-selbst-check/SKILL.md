@@ -1,11 +1,11 @@
 ---
 name: ziel-und-selbst-check
-description: Kostenloser Teaser-Skill aus dem Rankswer KI-Business-Universum (Edition 2027). Sorgt dafür, dass jede Aufgabe zuerst ein klares Ziel mit Abnahmekriterien bekommt und das Ergebnis vor der Abgabe selbst geprüft wird. Für KMU und Selbstständige im DACH-Raum.
-version: "2027.1-teaser"
+description: Kostenloser Praxis-Skill aus dem Rankswer KI-Business-Universum (Edition 2027). Sorgt dafür, dass jede Aufgabe zuerst ein klares Ziel mit Abnahmekriterien bekommt und das Ergebnis vor der Abgabe selbst geprüft wird. Für KMU und Selbstständige im DACH-Raum.
+version: "2027.1"
 license: MIT
 ---
 
-# Teaser-Skill #1: Ziel & Selbst-Check
+# Praxis-Skill #1: Ziel & Selbst-Check
 
 ## Wofür?
 Viele schwache KI-Ergebnisse entstehen, weil das Ziel unklar war oder niemand das Ergebnis vor der Abgabe geprüft hat. Dieser Skill baut beides fest in den Ablauf ein: **erst Ziel, dann Arbeit, dann Selbst-Check.**
@@ -62,7 +62,7 @@ Offene Punkte: [falls vorhanden]
 >
 > Selbst-Check: Kriterium 1 erfüllt · Kriterium 2 erfüllt · Kriterium 3 erfüllt · Offene Punkte: Name einsetzen.
 
-## Grenzen dieses Teaser-Skills
+## Grenzen dieses Praxis-Skills
 Dieser Skill prüft **ein einzelnes Ergebnis** gegen **ein einzelnes Ziel**. Er enthält keine Vorlagen für wiederkehrende Prüfungen, keine Qualitätsregeln je Dokumenttyp und keine Abläufe für mehrstufige Aufgaben.
 
 ---
@@ -76,4 +76,4 @@ Dieser Skill prüft **ein einzelnes Ergebnis** gegen **ein einzelnes Ziel**. Er 
 ➜ **Vollsystem ansehen:** [https://ki-business-universum.apps.grok.bot](https://ki-business-universum.apps.grok.bot)
 
 ---
-*Kostenloser Teaser · Rankswer KI-Business-Universum (Edition 2027) · Miguel Rego / Rankswer LLC · Unabhängiges Angebot, keine Verbindung zu Anthropic.*
+*Kostenloses Praxis-Starter-Kit · Rankswer KI-Business-Universum (Edition 2027) · Miguel Rego / Rankswer LLC · Unabhängiges Angebot, keine Verbindung zu Anthropic.*
