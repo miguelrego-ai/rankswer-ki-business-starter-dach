@@ -1,11 +1,11 @@
 ---
 name: kmu-briefing-generator
-description: Kostenloser Teaser-Skill aus dem Rankswer KI-Business-Universum (Edition 2027). Macht aus unsortierten Stichpunkten, Sprachnotizen oder E-Mail-Fragmenten in etwa 60 Sekunden ein klares Kunden- oder Team-Briefing. Für KMU und Selbstständige im DACH-Raum.
-version: "2027.1-teaser"
+description: Kostenloser Praxis-Skill aus dem Rankswer KI-Business-Universum (Edition 2027). Macht aus unsortierten Stichpunkten, Sprachnotizen oder E-Mail-Fragmenten in etwa 60 Sekunden ein klares Kunden- oder Team-Briefing. Für KMU und Selbstständige im DACH-Raum.
+version: "2027.1"
 license: MIT
 ---
 
-# Teaser-Skill #3: KMU-Briefing-Generator
+# Praxis-Skill #3: KMU-Briefing-Generator
 
 ## Wofür?
 Stichpunkte aus Telefonaten, Meetings oder Sprachnachrichten sind oft unsortiert. Dieser Skill macht daraus ein **klares, weitergebbares Briefing** für Kunden oder das Team – ohne dass etwas Wichtiges verloren geht.
@@ -68,7 +68,7 @@ Beliebig unsortiert: Stichpunkte, Halbsätze, Sprachnotiz-Transkript, E-Mail-Fra
 > ## 4. Rahmen – Budget ca. 5'000 [Währung offen]
 > ## 5. Offene Fragen – Welche Währung? Wer schickt das Angebot? Welche Seiten umfasst der Relaunch?
 
-## Grenzen dieses Teaser-Skills
+## Grenzen dieses Praxis-Skills
 Dieser Skill erstellt **ein allgemeines Briefing**. Er kennt keine branchenspezifischen Pflichtangaben, keine Angebots- oder Onboarding-Abläufe und keine Übergabe an Folgeaufgaben.
 
 ---
@@ -82,4 +82,4 @@ Dieser Skill erstellt **ein allgemeines Briefing**. Er kennt keine branchenspezi
 ➜ **Vollsystem ansehen:** [https://ki-business-universum.apps.grok.bot](https://ki-business-universum.apps.grok.bot)
 
 ---
-*Kostenloser Teaser · Rankswer KI-Business-Universum (Edition 2027) · Miguel Rego / Rankswer LLC · Unabhängiges Angebot, keine Verbindung zu Anthropic.*
+*Kostenloses Praxis-Starter-Kit · Rankswer KI-Business-Universum (Edition 2027) · Miguel Rego / Rankswer LLC · Unabhängiges Angebot, keine Verbindung zu Anthropic.*
