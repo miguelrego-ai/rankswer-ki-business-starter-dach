@@ -71,7 +71,7 @@ Dieser Skill prüft **ein einzelnes Ergebnis** gegen **ein einzelnes Ziel**. Er 
 
 **Was hier offen bleibt:** Für wiederkehrende Aufgaben wie Angebote, Wochenberichte, Website-Texte oder Datenauswertungen brauchst du eigene Qualitätsregeln, Planungs-Schritte und fertige Abläufe – nicht nur einen allgemeinen Selbst-Check.
 
-**Das schliesst das Vollsystem:** Der **vollständige 30er Skill-Vault** des Rankswer KI-Business-Universums (Edition 2027) enthält spezialisierte Skills mit eigenen Prüfregeln (z. B. Angebots-, Reporting- und Content-Workflows), rollenbezogene `CLAUDE.md`-Vorlagen und Qualitäts-Checklisten. Die **12 Branchen-Mini-E-Books** liefern dazu passende Abnahmekriterien je Branche.
+**Das schliesst das Vollsystem:** Der **vollständige 22er Skill-Vault** des Rankswer KI-Business-Universums (Edition 2027) enthält spezialisierte Skills mit eigenen Prüfregeln (z. B. Angebots-, Reporting- und Content-Workflows), rollenbezogene `CLAUDE.md`-Vorlagen und Qualitäts-Checklisten. Die **12 Branchen-Mini-E-Books** liefern dazu passende Abnahmekriterien je Branche.
 
 ➜ **Vollsystem ansehen:** [https://ki-business-universum.apps.grok.bot](https://ki-business-universum.apps.grok.bot)
 
