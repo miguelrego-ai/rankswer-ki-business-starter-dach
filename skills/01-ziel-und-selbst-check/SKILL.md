@@ -76,4 +76,4 @@ Dieser Skill prüft **ein einzelnes Ergebnis** gegen **ein einzelnes Ziel**. Er 
 ➜ **Vollsystem ansehen:** [https://ki-business-universum.apps.grok.bot](https://ki-business-universum.apps.grok.bot)
 
 ---
-*Kostenloses Praxis-Starter-Kit · Rankswer KI-Business-Universum (Edition 2027) · Miguel Rego / Rankswer LLC · Unabhängiges Angebot, keine Verbindung zu Anthropic.*
+*Kostenloses Praxis-Starter-Kit · Rankswer KI-Business-Universum (Edition 2027) · Miguel Rego Gomes dos Reis · Unabhängiges Angebot, keine Verbindung zu Anthropic.*
