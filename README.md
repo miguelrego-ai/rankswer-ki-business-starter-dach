@@ -141,5 +141,7 @@ MIT-Lizenz – siehe [`LICENSE`](LICENSE). Die Lizenz gilt für die Dateien in d
 ## Unabhängigkeitshinweis
 
 > Rankswer KI-Business-Universum ist ein unabhängiges Bildungs- und Beratungsangebot von Miguel Rego / Rankswer. Es steht in keiner Verbindung zu Anthropic PBC und wird von Anthropic weder erstellt, gesponsert, autorisiert noch unterstützt. Claude, Claude AI, Claude Cowork, Claude Code und Anthropic sind Marken von Anthropic PBC. Die Nennung erfolgt ausschliesslich zur Beschreibung der behandelten Werkzeuge.
+>
+> **KI-Transparenzhinweis (EU AI Act, Art. 50):** Teile der Texte, Grafiken, Audios oder Videos dieses Angebots wurden mit Unterstützung von KI-Systemen erstellt und durch Miguel Rego (Rankswer LLC) redaktionell geprüft, bearbeitet und freigegeben.
 
 Die Hinweise zur DSGVO in diesem Repo sind allgemeine Praxistipps und ersetzen keine Rechtsberatung.
