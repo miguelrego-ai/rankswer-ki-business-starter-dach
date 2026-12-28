@@ -130,7 +130,7 @@ Mehr über Rankswer: [https://rankswer.com/de/](https://rankswer.com/de/)
 
 ## Autor
 
-**Miguel Rego** · Rankswer LLC
+**Miguel Rego Gomes dos Reis**
 GitHub: [github.com/miguelrego-ai/rankswer-ki-business-starter-dach](https://github.com/miguelrego-ai/rankswer-ki-business-starter-dach)  
 [ki-business-universum.apps.grok.bot](https://ki-business-universum.apps.grok.bot) · [rankswer.com/de](https://rankswer.com/de/)
 
@@ -142,6 +142,38 @@ MIT-Lizenz – siehe [`LICENSE`](LICENSE). Die Lizenz gilt für die Dateien in d
 
 > Rankswer KI-Business-Universum ist ein unabhängiges Bildungs- und Beratungsangebot von Miguel Rego / Rankswer. Es steht in keiner Verbindung zu Anthropic PBC und wird von Anthropic weder erstellt, gesponsert, autorisiert noch unterstützt. Claude, Claude AI, Claude Cowork, Claude Code und Anthropic sind Marken von Anthropic PBC. Die Nennung erfolgt ausschliesslich zur Beschreibung der behandelten Werkzeuge.
 >
-> **KI-Transparenzhinweis (EU AI Act, Art. 50):** Teile der Texte, Grafiken, Audios oder Videos dieses Angebots wurden mit Unterstützung von KI-Systemen erstellt und durch Miguel Rego (Rankswer LLC) redaktionell geprüft, bearbeitet und freigegeben.
+> **KI-Transparenzhinweis (EU AI Act, Art. 50):** Teile der Texte, Grafiken, Audios oder Videos dieses Angebots wurden mit Unterstützung von KI-Systemen erstellt und durch Miguel Rego Gomes dos Reis redaktionell geprüft, bearbeitet und freigegeben.
 
 Die Hinweise zur DSGVO in diesem Repo sind allgemeine Praxistipps und ersetzen keine Rechtsberatung.
+
+## Impressum
+
+Angaben gemäß § 5 DDG
+
+Miguel Rego Gomes dos Reis
+Raabestraße 38a
+45525 Hattingen
+Deutschland
+
+**Kontakt**
+E-Mail: miguelregoseo@mailfence.com
+Telefon: +49 171 519 57 18
+
+**Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV**
+Miguel Rego Gomes dos Reis, Anschrift wie oben
+
+**Verbraucherstreitbeilegung**
+Ich bin nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+
+
+
+
+
+
+
+
+
+
+
+
+
