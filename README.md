@@ -114,10 +114,10 @@ Diese 3 Skills sind der Anfang. Das vollständige **Rankswer KI-Business-Univers
 
 | Baustein des Vollsystems | Was er ergänzt |
 |---|---|
-| **75-Seiten-E-Book** | Das komplette Praxis-Handbuch: Arbeitsweise, Workflows und Qualitätsregeln von Grund auf |
+| **125-Seiten-E-Book** | Das komplette Praxis-Handbuch: Arbeitsweise, Workflows und Qualitätsregeln von Grund auf |
 | **36-Folien-B2B-Seminar** | 2-Tage-Seminar für Teams und Unternehmen, inkl. Trainer-Leitfaden und Arbeitsbuch |
 | **12 Branchen-Mini-E-Books** | Fertige Anwendungsfälle je Branche, z. B. Zahnmedizin, Immobilien, E-Commerce, Tourismus, Kanzleien, Handwerk |
-| **Vollständiger 30er Skill-Vault** | 30 Skills, `CLAUDE.md`-Vorlagen je Rolle, MCP-Setups und Checklisten |
+| **Vollständiger 22er Skill-Vault** | 22 wiederverwendbare Business-Skills, `CLAUDE.md`-Vorlagen je Rolle, MCP-Setups und Checklisten |
 | **Udemy-Kursstruktur** | Schritt-für-Schritt-Lernpfad vom Einstieg bis zur Automatisierung |
 
 ### ➜ Jetzt das Vollsystem ansehen: **[https://ki-business-universum.apps.grok.bot](https://ki-business-universum.apps.grok.bot)**
