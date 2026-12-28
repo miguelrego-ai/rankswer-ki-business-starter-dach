@@ -54,5 +54,5 @@ Schliesse mit einer kurzen Zeile ab: **«Selbst-Check: erfüllt / teilweise erf�
 
 ---
 
-*Rankswer KI-Business-Universum (Edition 2027) · Miguel Rego / Rankswer LLC · https://ki-business-universum.apps.grok.bot*
+*Rankswer KI-Business-Universum (Edition 2027) · Miguel Rego Gomes dos Reis · https://ki-business-universum.apps.grok.bot*
 *Unabhängiges Angebot, keine Verbindung zu Anthropic. Claude, Claude AI, Claude Cowork und Claude Code sind Marken von Anthropic PBC.*
