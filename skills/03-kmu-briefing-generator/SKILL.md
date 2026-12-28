@@ -77,7 +77,7 @@ Dieser Skill erstellt **ein allgemeines Briefing**. Er kennt keine branchenspezi
 
 **Was hier offen bleibt:** Nach dem Briefing folgt die eigentliche Arbeit: Angebot schreiben, Kunden-Onboarding starten, Aufgaben verteilen, Inhalte produzieren. Und jede Branche braucht andere Pflichtangaben im Briefing.
 
-**Das schliesst das Vollsystem:** Der **vollständige 30er Skill-Vault** enthält die anschliessenden Workflow-Skills (z. B. Angebots-Generator, Kunden-Onboarding, Meeting-Protokoll zu Aufgaben, Wochen-Briefing für die Geschäftsführung) samt `CLAUDE.md`-Vorlagen. Die **12 Branchen-Mini-E-Books** liefern branchenspezifische Briefing-Vorlagen, etwa für Immobilien, Zahnmedizin, Handwerk, Tourismus oder Kanzleien.
+**Das schliesst das Vollsystem:** Der **vollständige 22er Skill-Vault** enthält die anschliessenden Workflow-Skills (z. B. Angebots-Generator, Kunden-Onboarding, Meeting-Protokoll zu Aufgaben, Wochen-Briefing für die Geschäftsführung) samt `CLAUDE.md`-Vorlagen. Die **12 Branchen-Mini-E-Books** liefern branchenspezifische Briefing-Vorlagen, etwa für Immobilien, Zahnmedizin, Handwerk, Tourismus oder Kanzleien.
 
 ➜ **Vollsystem ansehen:** [https://ki-business-universum.apps.grok.bot](https://ki-business-universum.apps.grok.bot)
 
