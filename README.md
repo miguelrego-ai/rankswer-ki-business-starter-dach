@@ -164,16 +164,3 @@ Miguel Rego Gomes dos Reis, Anschrift wie oben
 
 **Verbraucherstreitbeilegung**
 Ich bin nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
-
-
-
-
-
-
-
-
-
-
-
-
-
