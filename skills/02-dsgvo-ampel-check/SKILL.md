@@ -81,7 +81,7 @@ Dieser Skill prüft **einzelne Eingaben**. Er ersetzt keine Datenschutz-Folgenab
 
 **Was hier offen bleibt:** Im Alltag geht es nicht nur um einzelne Texte, sondern um ganze Abläufe: Kundenkorrespondenz beantworten, Meetings protokollieren, CRM-Exporte auswerten, Verträge vorprüfen – jeweils mit eigenen Datenschutz-Risiken und Team-Regeln.
 
-**Das schliesst das Vollsystem:** Der **vollständige 30er Skill-Vault** enthält spezialisierte Workflow-Skills (z. B. Support-Antworten, Meeting-Protokolle, Datenanalyse, Vertrags-Vorprüfung), einen ausführlichen Daten-Anonymisierer, MCP-Setups nach dem Prinzip der Datensparsamkeit und Team-Checklisten. Die **12 Branchen-Mini-E-Books** zeigen, welche Daten in sensiblen Branchen wie Zahnmedizin, Kanzleien oder Steuerberatung besonders geschützt werden müssen.
+**Das schliesst das Vollsystem:** Der **vollständige 22er Skill-Vault** enthält spezialisierte Workflow-Skills (z. B. Support-Antworten, Meeting-Protokolle, Datenanalyse, Vertrags-Vorprüfung), einen ausführlichen Daten-Anonymisierer, MCP-Setups nach dem Prinzip der Datensparsamkeit und Team-Checklisten. Die **12 Branchen-Mini-E-Books** zeigen, welche Daten in sensiblen Branchen wie Zahnmedizin, Kanzleien oder Steuerberatung besonders geschützt werden müssen.
 
 ➜ **Vollsystem ansehen:** [https://ki-business-universum.apps.grok.bot](https://ki-business-universum.apps.grok.bot)
 
