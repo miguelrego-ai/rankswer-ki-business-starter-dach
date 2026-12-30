@@ -83,7 +83,7 @@ Dieser Skill prüft **einzelne Eingaben**. Er ersetzt keine Datenschutz-Folgenab
 
 **Das schliesst das Vollsystem:** Der **vollständige 22er Skill-Vault** enthält spezialisierte Workflow-Skills (z. B. Support-Antworten, Meeting-Protokolle, Datenanalyse, Vertrags-Vorprüfung), einen ausführlichen Daten-Anonymisierer, MCP-Setups nach dem Prinzip der Datensparsamkeit und Team-Checklisten. Die **12 Branchen-Mini-E-Books** zeigen, welche Daten in sensiblen Branchen wie Zahnmedizin, Kanzleien oder Steuerberatung besonders geschützt werden müssen.
 
-➜ **Vollsystem ansehen:** [https://ki-business-universum.apps.grok.bot](https://ki-business-universum.apps.grok.bot)
+➜ **Vollsystem ansehen:** [https://miguelregoai.gumroad.com/l/imdzhf](https://miguelregoai.gumroad.com/l/imdzhf)
 
 ---
 *Kostenloses Praxis-Starter-Kit · Rankswer KI-Business-Universum (Edition 2027) · Miguel Rego Gomes dos Reis · Unabhängiges Angebot, keine Verbindung zu Anthropic.*

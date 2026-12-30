@@ -79,7 +79,7 @@ Dieser Skill erstellt **ein allgemeines Briefing**. Er kennt keine branchenspezi
 
 **Das schliesst das Vollsystem:** Der **vollständige 22er Skill-Vault** enthält die anschliessenden Workflow-Skills (z. B. Angebots-Generator, Kunden-Onboarding, Meeting-Protokoll zu Aufgaben, Wochen-Briefing für die Geschäftsführung) samt `CLAUDE.md`-Vorlagen. Die **12 Branchen-Mini-E-Books** liefern branchenspezifische Briefing-Vorlagen, etwa für Immobilien, Zahnmedizin, Handwerk, Tourismus oder Kanzleien.
 
-➜ **Vollsystem ansehen:** [https://ki-business-universum.apps.grok.bot](https://ki-business-universum.apps.grok.bot)
+➜ **Vollsystem ansehen:** [https://miguelregoai.gumroad.com/l/imdzhf](https://miguelregoai.gumroad.com/l/imdzhf)
 
 ---
 *Kostenloses Praxis-Starter-Kit · Rankswer KI-Business-Universum (Edition 2027) · Miguel Rego Gomes dos Reis · Unabhängiges Angebot, keine Verbindung zu Anthropic.*

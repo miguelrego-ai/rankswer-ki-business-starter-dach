@@ -30,6 +30,6 @@ Nutze den kostenlosen Praxis-Skill [`02-dsgvo-ampel-check`](../skills/02-dsgvo-a
 
 ---
 
-**Mehr Datenschutz-Praxis für ganze Arbeitsabläufe und sensible Branchen:** vollständiger 22er Skill-Vault und 12 Branchen-Mini-E-Books im Vollsystem ➜ [https://ki-business-universum.apps.grok.bot](https://ki-business-universum.apps.grok.bot)
+**Mehr Datenschutz-Praxis für ganze Arbeitsabläufe und sensible Branchen:** vollständiger 22er Skill-Vault und 12 Branchen-Mini-E-Books im Vollsystem ➜ [https://miguelregoai.gumroad.com/l/imdzhf](https://miguelregoai.gumroad.com/l/imdzhf)
 
 *Rankswer KI-Business-Universum (Edition 2027) · Miguel Rego Gomes dos Reis · Unabhängiges Angebot, keine Verbindung zu Anthropic. Claude, Claude AI, Claude Cowork und Claude Code sind Marken von Anthropic PBC.*

@@ -7,7 +7,7 @@ Praxissystem für **Claude AI, Claude Cowork & Claude Code** für KMU, Selbstst�
 
 [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-blue.svg)](LICENSE)
 [![Sprache: Deutsch](https://img.shields.io/badge/Sprache-Deutsch%20(DACH)-red.svg)](#)
-[![Vollsystem](https://img.shields.io/badge/Vollsystem-ki--business--universum.apps.grok.bot-black.svg)](https://ki-business-universum.apps.grok.bot)
+[![Vollsystem](https://img.shields.io/badge/Vollsystem-miguelregoai.gumroad.com-black.svg)](https://miguelregoai.gumroad.com/l/imdzhf)
 
 ---
 
@@ -120,7 +120,7 @@ Diese 3 Skills sind der Anfang. Das vollständige **Rankswer KI-Business-Univers
 | **Vollständiger 22er Skill-Vault** | 22 wiederverwendbare Business-Skills, `CLAUDE.md`-Vorlagen je Rolle, MCP-Setups und Checklisten |
 | **Udemy-Kursstruktur** | Schritt-für-Schritt-Lernpfad vom Einstieg bis zur Automatisierung |
 
-### ➜ Jetzt das Vollsystem ansehen: **[https://ki-business-universum.apps.grok.bot](https://ki-business-universum.apps.grok.bot)**
+### ➜ Jetzt das Vollsystem ansehen: **[https://miguelregoai.gumroad.com/l/imdzhf](https://miguelregoai.gumroad.com/l/imdzhf)**
 
 **Kostenlos vorab:** Die **5 Motion-Reels** zum Rankswer KI-Business-Universum (Edition 2027) findest du ebenfalls über die Landingpage und die Social-Media-Kanäle von Rankswer.
 
@@ -132,7 +132,7 @@ Mehr über Rankswer: [https://rankswer.com/de/](https://rankswer.com/de/)
 
 **Miguel Rego Gomes dos Reis**
 GitHub: [github.com/miguelrego-ai/rankswer-ki-business-starter-dach](https://github.com/miguelrego-ai/rankswer-ki-business-starter-dach)  
-[ki-business-universum.apps.grok.bot](https://ki-business-universum.apps.grok.bot) · [rankswer.com/de](https://rankswer.com/de/)
+[miguelregoai.gumroad.com](https://miguelregoai.gumroad.com/l/imdzhf) · [rankswer.com/de](https://rankswer.com/de/)
 
 ## Lizenz
 

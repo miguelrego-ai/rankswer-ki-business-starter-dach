@@ -73,7 +73,7 @@ Dieser Skill prüft **ein einzelnes Ergebnis** gegen **ein einzelnes Ziel**. Er 
 
 **Das schliesst das Vollsystem:** Der **vollständige 22er Skill-Vault** des Rankswer KI-Business-Universums (Edition 2027) enthält spezialisierte Skills mit eigenen Prüfregeln (z. B. Angebots-, Reporting- und Content-Workflows), rollenbezogene `CLAUDE.md`-Vorlagen und Qualitäts-Checklisten. Die **12 Branchen-Mini-E-Books** liefern dazu passende Abnahmekriterien je Branche.
 
-➜ **Vollsystem ansehen:** [https://ki-business-universum.apps.grok.bot](https://ki-business-universum.apps.grok.bot)
+➜ **Vollsystem ansehen:** [https://miguelregoai.gumroad.com/l/imdzhf](https://miguelregoai.gumroad.com/l/imdzhf)
 
 ---
 *Kostenloses Praxis-Starter-Kit · Rankswer KI-Business-Universum (Edition 2027) · Miguel Rego Gomes dos Reis · Unabhängiges Angebot, keine Verbindung zu Anthropic.*
